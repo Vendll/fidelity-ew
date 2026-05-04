@@ -267,10 +267,6 @@
 			</div>
 		{/if}
 	</section>
-{:else}
-	<section class="mx-auto my-20 max-w-2xl px-6 text-center">
-		<p class="text-lg text-muted-foreground md:text-xl">Hamarosan érkeznek a fotók.</p>
-	</section>
 {/if}
 
 <div class="h-12"></div>
